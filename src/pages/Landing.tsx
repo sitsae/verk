@@ -6,6 +6,7 @@ import Process from "../components/Process";
 import Footer from "../components/Footer";
 import { useEffect } from "react";
 import Responsive from "../components/Responsive";
+import Chat from "../components/Chat";
 
 export default function Landing() {
   useEffect(() => {
@@ -54,10 +55,10 @@ export default function Landing() {
       <div className="section-wrapper price">
         <Price />
       </div>
-
       <div className="section-wrapper footer">
         <Footer />
       </div>
+      <Chat />
     </>
   );
 }
